@@ -1,0 +1,7 @@
+{
+  "name": "scissors.js",
+  "version": "0.0.1",
+  "description": "Overlap tests and clash resolution for shapes made of convex pieces",
+  "type": "module",
+  "exports": "./src/index.js"
+}
